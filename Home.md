@@ -1,18 +1,18 @@
 [TOC levels=1-4]: # "#### Table of Contents"
 
 #### Table of Contents
-- [Developer Guidelines](file:///home/linuxwebexpert/SCVTA/CLOUD/devops-draft.wiki/Development/Developers.md#developer-guidelines)
-    - [Agile development standards](file:///home/linuxwebexpert/SCVTA/CLOUD/devops-draft.wiki/Development/Developers.md#agile-development-standards)
-    - [Software development tools](file:///home/linuxwebexpert/SCVTA/CLOUD/devops-draft.wiki/Development/Developers.md#software-development-tools)
-        - [JetBrains IntelliJ Ultimate](file:///home/linuxwebexpert/SCVTA/CLOUD/devops-draft.wiki/Development/Developers.md#jetbrains-intellij-ultimate)
-            - [IntelliJ Plugins](file:///home/linuxwebexpert/SCVTA/CLOUD/devops-draft.wiki/Development/Developers.md#intellij-plugins)
-        - [Microsoft Visual Studio](file:///home/linuxwebexpert/SCVTA/CLOUD/devops-draft.wiki/Development/Developers.md#microsoft-visual-studio)
-    - [Database design tools](file:///home/linuxwebexpert/SCVTA/CLOUD/devops-draft.wiki/Development/Developers.md#database-design-tools)
-        - [MySQL Workbench Community Edition](file:///home/linuxwebexpert/SCVTA/CLOUD/devops-draft.wiki/Development/Developers.md#mysql-workbench-community-edition)
-        - [pgModeler](file:///home/linuxwebexpert/SCVTA/CLOUD/devops-draft.wiki/Development/Developers.md#pgmodeler)
-    - [Project Management](file:///home/linuxwebexpert/SCVTA/CLOUD/devops-draft.wiki/Development/Developers.md#project-management)
-    - [Version control and change management](file:///home/linuxwebexpert/SCVTA/CLOUD/devops-draft.wiki/Development/Developers.md#version-control-and-change-management)
-    - [Security recommendations](file:///home/linuxwebexpert/SCVTA/CLOUD/devops-draft.wiki/Development/Developers.md#security-recommendations)
+- [Developer Guidelines](https://github.com/vta/devops/wiki#Development/Developers.md#developer-guidelines)
+    - [Agile development standards](https://github.com/vta/devops/wiki#Development/Developers.md#agile-development-standards)
+    - [Software development tools](https://github.com/vta/devops/wiki#Development/Developers.md#software-development-tools)
+        - [JetBrains IntelliJ Ultimate](https://github.com/vta/devops/wiki#Development/Developers.md#jetbrains-intellij-ultimate)
+            - [IntelliJ Plugins](https://github.com/vta/devops/wiki#Development/Developers.md#intellij-plugins)
+        - [Microsoft Visual Studio](https://github.com/vta/devops/wiki#Development/Developers.md#microsoft-visual-studio)
+    - [Database design tools](https://github.com/vta/devops/wiki#Development/Developers.md#database-design-tools)
+        - [MySQL Workbench Community Edition](https://github.com/vta/devops/wiki#Development/Developers.md#mysql-workbench-community-edition)
+        - [pgModeler](https://github.com/vta/devops/wiki#Development/Developers.md#pgmodeler)
+    - [Project Management](https://github.com/vta/devops/wiki#Development/Developers.md#project-management)
+    - [Version control and change management](https://github.com/vta/devops/wiki#Development/Developers.md#version-control-and-change-management)
+    - [Security recommendations](https://github.com/vta/devops/wiki#Development/Developers.md#security-recommendations)
 
 # Developer Guidelines
 The VTA has a Board of Director's initiative to become an innovator in technology within Silicon Valley for other government agencies to learn and adopt software development best practices, industry-standards, technical knowledge, and further promote public transit adoption.
