@@ -1,18 +1,18 @@
 [TOC levels=1-4]: # "#### Table of Contents"
 
 #### Table of Contents
-- [Developer Guidelines](https://github.com/vta/devops/wiki#Development/Developers.md#developer-guidelines)
-    - [Agile development standards](https://github.com/vta/devops/wiki#Development/Developers.md#agile-development-standards)
-    - [Software development tools](https://github.com/vta/devops/wiki#Development/Developers.md#software-development-tools)
-        - [JetBrains IntelliJ Ultimate](https://github.com/vta/devops/wiki#Development/Developers.md#jetbrains-intellij-ultimate)
-            - [IntelliJ Plugins](https://github.com/vta/devops/wiki#Development/Developers.md#intellij-plugins)
-        - [Microsoft Visual Studio](https://github.com/vta/devops/wiki#Development/Developers.md#microsoft-visual-studio)
-    - [Database design tools](https://github.com/vta/devops/wiki#Development/Developers.md#database-design-tools)
-        - [MySQL Workbench Community Edition](https://github.com/vta/devops/wiki#Development/Developers.md#mysql-workbench-community-edition)
-        - [pgModeler](https://github.com/vta/devops/wiki#Development/Developers.md#pgmodeler)
-    - [Project Management](https://github.com/vta/devops/wiki#Development/Developers.md#project-management)
-    - [Version control and change management](https://github.com/vta/devops/wiki#Development/Developers.md#version-control-and-change-management)
-    - [Security recommendations](https://github.com/vta/devops/wiki#Development/Developers.md#security-recommendations)
+- [Developer Guidelines](#developer-guidelines)
+    - [Agile development standards](#agile-development-standards)
+    - [Software development tools](#software-development-tools)
+        - [JetBrains IntelliJ Ultimate](#jetbrains-intellij-ultimate)
+            - [IntelliJ Plugins](#intellij-plugins)
+        - [Microsoft Visual Studio](#microsoft-visual-studio)
+    - [Database design tools](#database-design-tools)
+        - [MySQL Workbench Community Edition](#mysql-workbench-community-edition)
+        - [pgModeler](#pgmodeler)
+    - [Project Management](#project-management)
+    - [Version control and change management](#version-control-and-change-management)
+    - [Security recommendations](#security-recommendations)
 
 # Developer Guidelines
 The VTA has a Board of Director's initiative to become an innovator in technology within Silicon Valley for other government agencies to learn and adopt software development best practices, industry-standards, technical knowledge, and further promote public transit adoption.
