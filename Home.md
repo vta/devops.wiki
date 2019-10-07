@@ -1,7 +1,7 @@
 [TOC levels=1-4]: # "#### Table of Contents"
 
 #### Table of Contents
-- [Developer Guidelines](#developer-guidelines)
+- [Web & Mobile Developer Guidelines](#web--mobile-developer-guidelines)
     - [Agile development standards](#agile-development-standards)
     - [Software development tools](#software-development-tools)
         - [JetBrains IntelliJ Ultimate](#jetbrains-intellij-ultimate)
@@ -14,10 +14,10 @@
     - [Version control and change management](#version-control-and-change-management)
     - [Security recommendations](#security-recommendations)
 
-# Developer Guidelines
+# Web & Mobile Developer Guidelines
 The VTA has a Board of Director's initiative to become an innovator in technology within Silicon Valley for other government agencies to learn and adopt software development best practices, industry-standards, technical knowledge, and further promote public transit adoption.
 
-As such, we have decided upon a limited set of industry-standard tools for everyday development tasks that promote best practices and adherence to acceptable coding/security policies.
+As such, we have decided upon a standardized set of industry-standard tools for everyday development tasks that promote best practices and adherence to acceptable coding/security policies.
 
 We recommend reading our Agile Development Guidelines first to get an overview of VTA developer, vendor, and partner expectations and best practices for team collaboration.
 
