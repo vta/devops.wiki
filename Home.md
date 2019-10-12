@@ -104,7 +104,7 @@ In keeping with Agile methodologies best practices for software development, the
 We have adopted the practice of referencing GitHub issues with OpenProject work package items and vice versa.  This practice of associating the project activity with the development activity has significantly improved our coding standards and daily development workflow.
 
 > The easiest method to implement the documentation linkage is by hyperlinking the GitHub issue back to the OpenProject or Asana URL as the **_very first line of the issue_ using PIPE POUND URL notation**:
-```|# - https://projects.vta.org/projects/devops-server/work_packages/66/activity```
+```|#66 - https://projects.vta.org/projects/devops-server/work_packages/66/activity```
 
 Conclusively this indicates which feature, epic, task, or user story the GitHub issue is associated with and helps identify the progress of the Sprint and total completion of the feature branch or milestone.  Conformance to the PIPE POUND URL notation is strongly encouraged as it permits automated Sprint and Project Management integration of workflows, timelines, and developer activities.
 
